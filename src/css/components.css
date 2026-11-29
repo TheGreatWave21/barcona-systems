@@ -434,7 +434,7 @@
 .nownext .next li { color: var(--muted); }
 .nownext .next li::before { content: "○"; color: var(--accent); }
 
-/* ---------- BARCONA AI output demo ---------- */
+/* ---------- Odona output demo ---------- */
 .dd { display: grid; gap: var(--s-3); }
 @media (min-width: 1000px) { .dd { grid-template-columns: 1.35fr 1fr; align-items: start; } }
 .dd-stage { position: relative; border: 1px solid var(--line-2); border-radius: var(--radius); overflow: hidden; background: #1b1a17; }
@@ -516,7 +516,7 @@
 .lang-switch { font-family: var(--font-mono); font-size: var(--fs-xs); letter-spacing: 0.1em; padding: 0.3rem 0.55rem; border: 1px solid var(--line-2); border-radius: 4px; color: var(--muted); }
 .lang-switch:hover { color: var(--text); border-color: var(--text); }
 
-/* ---------- BARCONA AI logo: used only where the AI is the subject ---------- */
+/* ---------- Odona logo: used only where the AI is the subject ---------- */
 .eyebrow--ai { gap: 0.7rem; }
 .eyebrow--ai::before { display: none; }
 .eyebrow--ai img { width: 44px; height: 44px; }

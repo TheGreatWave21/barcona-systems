@@ -7,8 +7,8 @@ A static rebuild of barconasystems.de. It uses plain HTML, CSS and JavaScript, w
 ## Pages
 | File | Content |
 |---|---|
-| `index.html` | Home: hero, problem, BARCONA AI steps, two ways to deploy, TraceUnit scroll scene, live floor-map demo, use cases, timeline, team, CTA |
-| `barcona-ai.html` | Software core: architecture, 4 steps, multi-frame tracking, status flags, output, ready/next |
+| `index.html` | Home: hero, problem, Odona steps, two ways to deploy, TraceUnit scroll scene, live floor-map demo, use cases, timeline, team, CTA |
+| `odona.html` | Software core: architecture, 4 steps, multi-frame tracking, status flags, output, ready/next |
 | `detection-unit.html` | Forklift-mounted unit: concept, operation, benefit, comparison with TraceUnit, FAQ |
 | `traceunit.html` | Autonomous robot: capabilities, scan cycle, spec sheet, FAQ |
 | `about.html` | Story, values, team, location |

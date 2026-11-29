@@ -1,5 +1,5 @@
 /* ==========================================================
-   BARCONA AI result demo: simplified illustration with fictional labels and IDs.
+   Odona result demo: simplified illustration with fictional labels and IDs.
    ========================================================== */
 (function () {
   const hosts = document.querySelectorAll('[data-include="detect"]');
@@ -13,7 +13,7 @@
     Scanning: "Scannen", "Linking to shelf": "Regal zuordnen", Result: "Ergebnis",
     Read: "Gelesen", "Not relevant": "Nicht relevant", "Needs a check": "Prüfung nötig",
     "Linked to shelf": "Dem Regal zugeordnet", "Arrow recognised": "Pfeil erkannt",
-    "BARCONA AI · Output": "BARCONA AI · Ergebnis", "results.xlsx": "ergebnisse.xlsx",
+    "Odona · Output": "Odona · Ergebnis", "results.xlsx": "ergebnisse.xlsx",
   };
   const tr = (s) => (DE && DICT[s]) || s;
 
@@ -91,7 +91,7 @@
     }).join("");
 
     return `
-    <svg class="dd-svg" viewBox="0 0 800 680" role="img" aria-label="${DE ? "Vereinfachte Illustration eines BARCONA-AI-Ergebnisses: Pakete in einem Lagerregal, gelesene Barcodes werden dem Regal zugeordnet" : "Simplified illustration of a BARCONA AI result: packages on a warehouse shelf with read barcodes linked to the shelf"}">
+    <svg class="dd-svg" viewBox="0 0 800 680" role="img" aria-label="${DE ? "Vereinfachte Illustration eines Odona-Ergebnisses: Pakete in einem Lagerregal, gelesene Barcodes werden dem Regal zugeordnet" : "Simplified illustration of an Odona result: packages on a warehouse shelf with read barcodes linked to the shelf"}">
       <rect width="800" height="680" fill="#1b1a17"/>
       <!-- back of rack -->
       <rect x="580" y="40" width="110" height="640" fill="#24231f"/>
@@ -149,7 +149,7 @@
     el.className = "dd";
     el.innerHTML = `
       <div class="dd-stage">
-        <span class="hud-label hud-label--tl"><span class="rec"></span>${tr("BARCONA AI · Output")}</span>
+        <span class="hud-label hud-label--tl"><span class="rec"></span>${tr("Odona · Output")}</span>
         <span class="hud-label hud-label--tr dd-phase" aria-live="off">${tr("Scanning")}</span>
         ${svg()}
       </div>
