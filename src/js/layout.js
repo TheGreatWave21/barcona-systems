@@ -45,7 +45,7 @@
   const switchHref = DE ? "../" + file : "bs-german/" + file;
 
   const NAV = [
-    ["barcona-ai.html", "BARCONA AI"],
+    ["odona.html", "Odona"],
     ["detection-unit.html", "Detection Unit"],
     ["traceunit.html", "TraceUnit"],
     ["about.html", T.about],
@@ -84,7 +84,7 @@
           <div>
             <h4>${T.product}</h4>
             <ul>
-              <li><a href="barcona-ai.html">BARCONA AI</a></li>
+              <li><a href="odona.html">Odona</a></li>
               <li><a href="detection-unit.html">Detection Unit</a></li>
               <li><a href="traceunit.html">TraceUnit-1-30x</a></li>
               <li><a href="index.html#demo">${T.demo}</a></li>
