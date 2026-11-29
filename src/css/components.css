@@ -515,3 +515,14 @@
 /* Language switch (EN/DE) */
 .lang-switch { font-family: var(--font-mono); font-size: var(--fs-xs); letter-spacing: 0.1em; padding: 0.3rem 0.55rem; border: 1px solid var(--line-2); border-radius: 4px; color: var(--muted); }
 .lang-switch:hover { color: var(--text); border-color: var(--text); }
+
+/* ---------- BARCONA AI logo: used only where the AI is the subject ---------- */
+.eyebrow--ai { gap: 0.7rem; }
+.eyebrow--ai::before { display: none; }
+.eyebrow--ai img { width: 44px; height: 44px; }
+.page-hero--ai .ai-mark { width: min(70%, 260px); height: auto; margin: 0 0 var(--s-3); animation: fade 1.2s var(--ease) 0.2s both; }
+@media (min-width: 1000px) {
+  .page-hero--ai .container { display: grid; grid-template-columns: minmax(0, 1fr) 360px; column-gap: var(--s-6); align-content: start; }
+  .page-hero--ai .container > * { grid-column: 1; justify-self: start; }
+  .page-hero--ai .ai-mark { grid-column: 2; grid-row: 1 / span 5; align-self: center; width: 360px; margin: 0; }
+}
